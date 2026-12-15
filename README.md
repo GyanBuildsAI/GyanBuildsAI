@@ -5,6 +5,7 @@
 **Real AI apps, built from idea to production, the way companies actually use them.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-@GyanBuildsAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@GyanBuildsAI?sub_confirmation=1)
+[![Website](https://img.shields.io/badge/Website-gyanbuildsai.github.io-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gyanbuildsai.github.io)
 [![AWS Certified](https://img.shields.io/badge/AWS-2×%20Certified-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](#-certifications)
 
 </div>
