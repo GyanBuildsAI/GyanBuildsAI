@@ -16,7 +16,7 @@ I'm Gyan, a software engineer with 7+ years of building enterprise applications.
 
 | # | Project | What it shows | Code |
 |---|---|---|---|
-| 01 | **Production RAG chatbot that refuses to guess** | Hybrid search (vectors + BM25), RRF, cross-encoder reranking, citations, streaming FastAPI, tests, Docker | [rag-policy-assistant](https://github.com/GyanBuildsAI/rag-policy-assistant) |
+| 01 | **Production RAG app that never hallucinates** | Hybrid search (vectors + BM25), RRF, cross-encoder reranking, citations, streaming FastAPI, tests, Docker | [rag-policy-assistant](https://github.com/GyanBuildsAI/rag-policy-assistant) |
 | 02 | Testing your RAG before you ship | Measuring answer quality with real questions | *coming next* |
 
 ## 🧰 Tech stack
