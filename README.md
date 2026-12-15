@@ -14,9 +14,9 @@ I'm Gyan, a software engineer with 7+ years of building enterprise applications.
 
 ## 🚀 Projects
 
-| # | Project | What it shows | Code |
+| # | Project | What it shows | Code · Video |
 |---|---|---|---|
-| 01 | **Production RAG app that never hallucinates** | Hybrid search (vectors + BM25), RRF, cross-encoder reranking, citations, streaming FastAPI, tests, Docker | [rag-policy-assistant](https://github.com/GyanBuildsAI/rag-policy-assistant) |
+| 01 | **Production RAG app that never hallucinates** | Hybrid search (vectors + BM25), RRF, cross-encoder reranking, citations, streaming FastAPI, tests, Docker | [rag-policy-assistant](https://github.com/GyanBuildsAI/rag-policy-assistant) · [▶ Watch](https://youtu.be/Um0lP5chOPM) |
 | 02 | Testing your RAG before you ship | Measuring answer quality with real questions | *coming next* |
 
 ## 🧰 Tech stack
