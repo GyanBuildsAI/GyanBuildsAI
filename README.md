@@ -2,7 +2,7 @@
 
 # Gyan Builds AI
 
-**Real AI apps, built from idea to production, the way companies actually use them.**
+**Free Python for AI course: from zero to Gen AI & Agentic AI, step by step.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-@GyanBuildsAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@GyanBuildsAI?sub_confirmation=1)
 [![Website](https://img.shields.io/badge/Website-gyanbuildsai.github.io-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gyanbuildsai.github.io)
@@ -10,14 +10,30 @@
 
 </div>
 
-I'm Gyan, a software engineer with 7+ years of building enterprise applications. On the **Gyan Builds AI** YouTube channel I build complete AI projects step by step, from an empty folder to a running container, and show where they fit in a real company. Every project's code is here, free.
+I'm Gyan, a software engineer with 7+ years of building enterprise applications. On the **Gyan Builds AI** YouTube channel I teach **Python for AI** for complete beginners: from your first line of Python, step by step, all the way to Gen AI and AI agents. Every lesson's code, board notes and practice are here, free.
+
+## 📚 Python for AI Full Course for Beginners | Zero to Gen AI & Agentic AI
+
+👉 **Code, notes and practice for every lesson: [python-for-ai-course](https://github.com/GyanBuildsAI/python-for-ai-course)**
+
+| # | Lesson |
+|---|---|
+| 0 | Python for AI Full Course: Roadmap to Gen AI & Agentic AI |
+| 1 | Python + VS Code Setup for Beginners |
+| 2 | Python Variables & Data Types Explained |
+| 3 | Python print(), Comments & f-strings |
+| 4 | Python Type Casting: int, float, str |
+| 5 | Python input() Explained + Mini AI App |
+
+New lessons are added regularly. Watch in order on [YouTube](https://www.youtube.com/@GyanBuildsAI?sub_confirmation=1), starting with Lesson 0.
+
+**Every lesson:** the idea on a whiteboard → the code live in VS Code, every line commented → practice. No experience needed.
 
 ## 🚀 Projects
 
-| # | Project | What it shows | Code · Video |
+| # | Project | What it shows | Video |
 |---|---|---|---|
-| 01 | **Production RAG app that never hallucinates** | Hybrid search (vectors + BM25), RRF, cross-encoder reranking, citations, streaming FastAPI, tests, Docker | [rag-policy-assistant](https://github.com/GyanBuildsAI/rag-policy-assistant) · [▶ Watch](https://youtu.be/Um0lP5chOPM) |
-| 02 | Testing your RAG before you ship | Measuring answer quality with real questions | *coming next* |
+| 01 | **Production RAG app that never hallucinates** | Hybrid search (vectors + BM25), RRF, cross-encoder reranking, citations, streaming FastAPI, tests, Docker | [▶ Watch](https://youtu.be/Um0lP5chOPM) |
 
 ## 🧰 Tech stack
 
@@ -32,10 +48,6 @@ I'm Gyan, a software engineer with 7+ years of building enterprise applications.
 
 - AWS Certified Solutions Architect – Associate
 - AWS Certified CloudOps Engineer – Associate
-
-## 🎬 How every build works
-
-**Problem → Architecture → Code (line by line, every new term explained) → Tests → Docker → Production checklist**
 
 ---
 <sub>A personal learning channel. Views are my own, and all demo companies and data are fictional.</sub>
