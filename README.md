@@ -29,12 +29,6 @@ New lessons are added regularly. Watch in order on [YouTube](https://www.youtube
 
 **Every lesson:** the idea on a whiteboard → the code live in VS Code, every line commented → practice. No experience needed.
 
-## 🚀 Projects
-
-| # | Project | What it shows | Video |
-|---|---|---|---|
-| 01 | **Production RAG app that never hallucinates** | Hybrid search (vectors + BM25), RRF, cross-encoder reranking, citations, streaming FastAPI, tests, Docker | [▶ Watch](https://youtu.be/Um0lP5chOPM) |
-
 ## 🧰 Tech stack
 
 - **AI & LLM apps:** Generative AI, Agentic AI, RAG, LLM integration, LangChain, vector databases, hybrid search, reranking
