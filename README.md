@@ -1,6 +1,6 @@
 <div align="center">
 
-# Gyan Builds AI
+[![Gyan Builds AI: free AI & tech tutorials, step by step. Now: free Python for AI course](assets/banner.jpg)](https://www.youtube.com/@GyanBuildsAI?sub_confirmation=1)
 
 **Free Python for AI course: from zero to Gen AI & Agentic AI, step by step.**
 
